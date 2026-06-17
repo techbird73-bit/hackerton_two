@@ -18,7 +18,7 @@ from streamlit_folium import st_folium
 # ──────────────────────────────────────────────
 # 설정
 # ──────────────────────────────────────────────
-SERVICE_KEY = st.secrets.get("KMA_SERVICE_KEY", "여기에_발급키")
+SERVICE_KEY = st.secrets.get("KMA_SERVICE_KEY", "d5444eb6b56fd06b5dabfb964c8855018e1e40856cdb9bb5fa7a7c8782df4403")
 ENDPOINT = (
     "https://apis.data.go.kr/1360000/"
     "VilageFcstInfoService_2.0/getUltraSrtNcst"
